@@ -1,0 +1,12 @@
+{
+  "skipRules": ["final-class"],
+  "tipChecks": { "install": "./mvnw -B clean install" },
+  "scopeLabels": {
+    "archetype": "area: archetype",
+    "integration": "area: spring integration"
+  },
+  "pathLabels": [
+    ["archetype/", "area: archetype"],
+    ["integration/", "area: spring integration"]
+  ]
+}
